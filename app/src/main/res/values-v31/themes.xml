@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowSplashScreenBackground">@color/verve_surface</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_verve_mark</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/verve_surface_container</item>
+        <item name="android:windowSplashScreenAnimationDuration">420</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

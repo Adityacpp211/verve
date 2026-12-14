@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="verve_surface">#FBFAFF</color>
+    <color name="verve_surface_container">#FFFFFF</color>
+    <color name="verve_violet">#7837D8</color>
+    <color name="verve_lavender">#B991F2</color>
+    <color name="verve_text">#19162B</color>
+    <color name="verve_text_muted">#625D73</color>
+</resources>
