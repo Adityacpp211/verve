@@ -18,7 +18,7 @@ This source archive does not include a prebuilt APK. Open the project in Android
 
 The APK will be generated at `app/build/outputs/apk/debug/app-debug.apk`.
 
-## 🔑 First time you open it
+## First time you open it
 
 The app will show one screen asking for **one permission**. This is required.
 Without it, the app cannot see which app you opened, so it can never block anything.
@@ -39,7 +39,7 @@ The app opens by itself. **It will never ask you again** as long as the permissi
 
 ---
 
-## ▶️ Try it in 2 minutes
+## Try it in 2 minutes
 
 A quick way to see everything working:
 
@@ -47,14 +47,14 @@ A quick way to see everything working:
 |---|---------|---------------------|
 | 1 | Open **Blocks** → **+ Add New Block Rule** | A list of the apps on your phone |
 | 2 | Pick **Block Shorts / Reels** → choose **YouTube** | Tick **Shorts**, then tap **Save Rule** |
-| 3 | Open YouTube | Opens normally ✅ |
-| 4 | Tap the **Shorts** tab | Verve stops you with a full‑screen pause 🛑 |
+| 3 | Open YouTube | Opens normally  |
+| 4 | Tap the **Shorts** tab | Verve stops you with a full‑screen pause  |
 | 5 | Press back | You return to **YouTube's home page** — not into Shorts |
 | 6 | Open **Insights** | Your block is counted there |
 
 ---
 
-## ✨ What the app can do
+##  What the app can do
 
 ### Block what you choose
 
@@ -109,12 +109,12 @@ STORE_PASSWORD=<your password> KEY_PASSWORD=<your password> ./gradlew :app:assem
 
 The finished file appears in `app/build/outputs/apk/release/`.
 
-> ⚠️ Updates must be signed with the **same** keystore (`my-upload-key.jks`).
+>  Updates must be signed with the **same** keystore (`my-upload-key.jks`).
 > If you lose it, phones will refuse to install your update over the old app. Keep a backup.
 
 ---
 
-## 🧠 How it works
+##  How it works
 
 Verve uses Android's **Accessibility Service** to see which app is in front.
 That is the only way an app can know this.
@@ -149,7 +149,7 @@ app/src/main/java/com/example/
 
 ---
 
-## 🙋 If something does not work
+##  If something does not work
 
 | Problem | Why | Fix |
 |---------|-----|-----|
@@ -160,7 +160,7 @@ app/src/main/java/com/example/
 
 ---
 
-## 📌 Honest notes
+##  Honest notes
 
 We would rather tell you the limits than pretend they are not there.
 
