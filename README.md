@@ -81,7 +81,7 @@ Focus time, screen time, blocks stopped, your streak, and a 7‑day chart.
 
 ---
 
-## 💻 Run it from the source code
+##  Run it from the source code
 
 **You need:** [Android Studio](https://developer.android.com/studio) (Narwhal or newer) and a phone or emulator running Android 7.0+.
 
@@ -90,7 +90,7 @@ Focus time, screen time, blocks stopped, your streak, and a 7‑day chart.
 1. Open Android Studio.
 2. Choose **Open** and select this project folder.
 3. Wait for Gradle to finish loading (bottom bar shows when it is done).
-4. Press the green **▶ Run** button.
+4. Press the green ** Run** button.
 5. On the phone, grant the Accessibility permission as shown above.
 
 That is all. No API keys and no extra setup are needed.
