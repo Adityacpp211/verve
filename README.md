@@ -8,7 +8,7 @@ the For You feed — and leaves the rest of the app working.
 
 ---
 
-## 📲 Build and install the app
+## Build and install the app
 
 This source archive does not include a prebuilt APK. Open the project in Android Studio and run it on an Android 7.0+ device, or build a debug APK with:
 
